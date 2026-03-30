@@ -1,18 +1,30 @@
 # TUIASI_OCS_TEAM11_2025
-
-A Python framework for optimization algorithms developed by Team 11.
-
----
+A comprehensive Python framework for solving Optimization and Constraint Satisfaction problems, developed by Team 11 at the Faculty of Automatic Control and Computer Engineering (TUIASI).
 
 ## Table of Contents
+- [About the Project](#about-the-project)
 - [Installation](#installation)
 - [Usage](#usage)
   - [Running Examples](#running-examples)
   - [Developing with the Framework](#developing-with-the-framework)
 - [Folder Structure](#folder-structure)
+- [Results](#results)
 
 ---
 
+## About the Project
+
+This project implements a versatile suite of stochastic, evolutionary, and heuristic optimization algorithms designed to find optimal or near-optimal solutions across continuous and discrete search spaces. The framework treats objective functions as "oracles" and elegantly handles variable bounds and feasibility constraints.
+
+Inspired by laboratory studies and course concepts, the framework provides robust, structured implementations of:
+- **Random Search (RS):** Includes extensive variations such as Classical, Adaptive, Self-Adaptive, and Population-based strategies designed to escape local minima using controlled step sizes.
+- **Canonical Genetic Algorithms (CGA):** Features binary-encoded chromosomes, roulette-wheel selection, bit-flipping mutation, and customizable crossover operations for combinatorial problems.
+- **Real-Valued Genetic Algorithms (RGA):** Optimized for continuous multi-dimensional search spaces directly using floating-point representations.
+- **Differential Evolution (DE):** Advanced stochastic optimization algorithms utilizing differential mutation over population vectors.
+
+Beyond the algorithms, the framework features a uniform testing suite capable of running against established benchmarks (such as the CEC 2005 continuous optimization problems), tracking results into structured datasets, and rendering detailed analytical convergence plots.
+
+---
 ## Installation
 
 To set up the project, follow these steps:
