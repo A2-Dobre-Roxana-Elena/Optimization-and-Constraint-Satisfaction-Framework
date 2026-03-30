@@ -22,7 +22,7 @@ Inspired by laboratory studies and course concepts, the framework provides robus
 - **Real-Valued Genetic Algorithms (RGA):** Optimized for continuous multi-dimensional search spaces directly using floating-point representations.
 - **Differential Evolution (DE):** Advanced stochastic optimization algorithms utilizing differential mutation over population vectors.
 
-Beyond the algorithms, the framework features a uniform testing suite capable of running against established benchmarks (such as the CEC 2005 continuous optimization problems), tracking results into structured datasets, and rendering detailed analytical convergence plots.
+Beyond the algorithms, the framework features a uniform testing suite capable of running against established benchmarks. It has been thoroughly evaluated on classical complex test functions—including the Ackley, Griewank, Rastrigin, Rosenbrock, and Sphere functions in various dimensions (e.g., 5D and 10D). Results are tracked into structured datasets and rendered as detailed analytical convergence plots.
 
 ---
 ## Installation
